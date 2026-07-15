@@ -34,6 +34,19 @@ This project demonstrates automated testing of a web application module using **
 * [Watch the Video of BookTickets Page](Media/BookTickets.mp4)
 * [Watch the Video of FantasySport](Media/FantasySport.mp4)
 
+## Test Reports
+* **Registration Page**
+![Registration](Media/Registration.png)
+* **BookTickets Page**
+  ![BookTickets](Media/BookTickets.png)
+* **FantasySports Page**
+  ![FantasySports](Media/FantasySports.png)
+* **ScreenshotReports**
+  ![FantasySports](Media/ScreenshotReport.png)
+
+
+
+
 ## Project Objective
 
 The objective of this project is to reduce manual testing efforts, improve test coverage, and ensure consistent validation of application functionality through automated testing practices.
