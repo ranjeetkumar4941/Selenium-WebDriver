@@ -28,6 +28,12 @@ This project demonstrates automated testing of a web application module using **
 * Test Case Execution
 * Defect Identification and Verification
 
+## Automation Demo
+
+* [Watch the Video of Registration Page](Media/Registration.mp4)
+* [Watch the Video of BookTickets Page](Media/BookTickets.mp4)
+* [Watch the Video of FantasySport](Media/FantasySport.mp4)
+
 ## Project Objective
 
 The objective of this project is to reduce manual testing efforts, improve test coverage, and ensure consistent validation of application functionality through automated testing practices.
